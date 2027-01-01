@@ -1,6 +1,6 @@
 print("Calcolo sconto - incremento percentuale.\n")
 print("Versione 0.1.1 (2015)\n")
-print("sviluppato per la Tenda Sistem srl da Diego Regina\n\n\n")
+print("sviluppato da Diego Regina\n\n\n")
 risposta = "n"
 while risposta != "s":
 	PrezzoDiPartenza = float(input("\nPrezzo di partenza: "))
